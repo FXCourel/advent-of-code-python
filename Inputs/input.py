@@ -5,7 +5,7 @@ def colonneBasique():
     data = []
     i = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
             data.append(ligne)
@@ -19,7 +19,7 @@ def colonneSeparesEspaces():
     countEnter = 0
     i = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
             # Separateur espace
@@ -35,7 +35,7 @@ def colonneSeparesEspaces():
 
 def ligneUnique(splitChar):
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         data = re.split(splitChar, fichier.readline().removesuffix("\n"))
 
     return data
@@ -47,7 +47,7 @@ def matriceBasique(splitChar):
     i = 0
     j = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
 
@@ -69,7 +69,7 @@ def matriceDoubleSplit(splitChar1, splitChar2):
     i = 0
     j = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
 
@@ -93,7 +93,7 @@ def matriceSeparesEspaces(splitChar):
     i = 0
     j = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
             # Separateur espace
@@ -117,7 +117,7 @@ def tableauDoubleEntree():
     i = 0
     j = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
             data.append(list(ligne))

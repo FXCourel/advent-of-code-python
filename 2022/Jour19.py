@@ -122,7 +122,7 @@ def evaluate_options(
 
 
 def get_daily_input():
-    with open(f"/home/francois-xavier/Documents/Code/AoC/Python/input.txt") as f:
+    with open(f"/home/francois-xavier/Code/Advent-of-Code-python/input.txt") as f:
         for line in f:
             yield line.strip("\n")
 

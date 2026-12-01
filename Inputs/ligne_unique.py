@@ -10,7 +10,7 @@ Output :
 
 """
 
-with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
     charSplit = ','
     data = fichier.readline().removesuffix("\n").split(charSplit)
 

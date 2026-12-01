@@ -7,7 +7,7 @@ def matrice_basique():
     i = 0
     j = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
 
@@ -30,7 +30,7 @@ def matrice_basique2(splitChar):
     i = 0
     j = 0
 
-    with open("/home/francois-xavier/Documents/Code/AoC/Python/input.txt", "r") as fichier:
+    with open("/home/francois-xavier/Code/Advent-of-Code-python/input.txt", "r") as fichier:
         for ligne in fichier:
             ligne = ligne.removesuffix("\n")
 
