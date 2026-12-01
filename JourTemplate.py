@@ -13,6 +13,6 @@ def solve_b():
     return
 
 
-print("=-=-=-=-= AoC 2025 Day X =-=-=-=-=")
+print("=-=-=-=-= AoC 2026 Day X =-=-=-=-=")
 print("Part 1:", solve_a())
 print("Part 2:", solve_b())
